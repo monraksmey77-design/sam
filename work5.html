@@ -1,0 +1,125 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="">
+    <title></title>
+</head>
+
+<body>
+<script>
+
+    function StudentInfo() {
+        let name = prompt("Please Enter Your Name!");
+        while(!name || !/^[A-Za-z\s\-]+$/.test(name)){
+            name = prompt("Invalid! Please Enter Your Name again!");
+        }
+
+        let gender = prompt("Please Enter Your Gender [Male,Female,None]!");
+        while(!["male","female","none","Male","Female","None"].includes(gender)){
+            gender = prompt("Invalid! Please Enter Your Gender again!");
+        }
+
+        let group = prompt("Please Choose Your Group [SW3,SW4,SW13,SW14]!");
+        while(!["sw3","sw4","sw13","sw14","SW3","SW4","SW13","SW14"].includes(group)){
+            group = prompt("Invalid! Please Choose Your Group again!");
+        }
+
+        return { name, gender, group };
+    }
+
+    function Scores() {
+        const subjects = 
+        ["Web Development",
+        "Networking", "C#",
+        "UX/UI", "Studio Photography",
+        "Data Modeling", "DSA",
+        "Graphic Design",
+         "Computer Accounting"];
+        let scores = {};
+        subjects.forEach(sub => {
+            let score = parseInt(prompt(`Enter score for ${sub} (0-100):`));
+            while(isNaN(score) || score < 0 || score > 100){
+                score = parseInt(prompt(`Invalid! Enter score for ${sub} again:`));
+            }
+            scores[sub] = score;
+        });
+        return scores;
+    }
+
+
+    function calculateResult(scores) {
+        let totalScore = Object.values(scores).reduce((a, b) => a + b, 0);
+        let average = (totalScore / Object.keys(scores).length).toFixed(2);
+        let result, color;
+        if(average >= 50){
+            result = "Passed";
+            color = "purple";
+        } else {
+            result = "Failed";
+            color = "blue";
+        }
+        return { totalScore, average, result, color };
+    }
+
+   
+    function displayResult(student, scores, calculation) {
+        const { name, gender, group } = student;
+        const { totalScore, average, result } = calculation;
+    
+        let output = `
+        Result
+        Name: ${name}
+        Gender: ${gender}
+        Group: ${group}
+        
+        ${Object.entries(scores).map(([sub, sc]) => `${sub}: ${sc}`).join('\n')}
+ 
+        Total Score: ${totalScore}
+        Average: ${average}
+        Result: ${result}
+        `;
+
+        document.write(`<h1><pre>${output}</pre></h1>`);
+      
+    }
+
+    
+    const studentInfo = StudentInfo();
+    const studentScores = Scores();
+    const calculation = calculateResult(studentScores);
+    displayResult(studentInfo, studentScores, calculation);
+</script>
+</body>>
+</html> -->
+
+
+    
+    <!-- <script>
+     function add (a, b) {
+        return a+b;
+     }
+     console.log (add (5,3));
+    </script> -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+</body>
+<script>
+    // function add(a , b) {
+    //     return a+b ;
+    // }
+    // console.log(add(4,5));
+
+    function greet (name){
+        return "hello"+name+ "!";
+    }
+    console.log(greet ("LILY") );
+</script>
+</html>
